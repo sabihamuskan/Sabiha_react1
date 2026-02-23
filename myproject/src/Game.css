@@ -1,0 +1,62 @@
+.game-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.score {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+/* Button container */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Green button */
+.green-btn {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 50px;
+  background-color: #28a745;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.green-btn:hover {
+  background-color: #218838;
+  transform: scale(1.1);
+}
+
+/* Red button */
+.red-btn {
+  padding: 15px 25px;
+  border: none;
+  border-radius: 50px;
+  background-color: #dc3545;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.red-btn:hover {
+  background-color: #c82333;
+  transform: scale(1.1);
+}
+
+/* Reset button */
+.reset-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #444;
+  color: white;
+  cursor: pointer;
+}
